@@ -79,7 +79,14 @@ export default function ArticleDetail() {
           </div>
 
           <div className="article">
-            {post.body?.map((p, i) => <p className="artp" key={i}>{p}</p>)}
+            {post.body?.map((p, i) => (typeof p === 'string'
+              ? <p className="artp" key={i}>{p}</p>
+              : (
+                <figure className="artfig" key={i}>
+                  <img src={`/${p.image}`} alt="" loading="lazy" />
+                  {p.caption && <figcaption>{p.caption}</figcaption>}
+                </figure>
+              )))}
           </div>
 
           {post.video && (

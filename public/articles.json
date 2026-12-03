@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "dateText": "2 December 2026",
+      "title": "Bear Down: Cal Defeats UCLA in Crushing 11-3 Victory",
+      "titleClass": "articleTitle",
+      "excerpt": "Cal Ice Hockey routed long-time rival UCLA 11-3 in front of a packed Big Freeze crowd, led by a Roy Chebaclo hat trick.",
+      "image": "images/article16.jpg",
+      "href": "/news/article16",
+      "id": "article16",
+      "body": [
+        "The Cal Ice Hockey team delivered a roaring victory against their long-time rivals UCLA at the Big Freeze, officially showing the West Coast who really runs bear territory. The stands were packed with excited students, family members of players, and Cal Ice Hockey alumni. Not an empty seat was spotted in the ice center, with some fans standing along the rails to catch a glimpse of the action.",
+        {
+          "image": "images/article16-3.webp",
+          "caption": "Cal Ice Hockey fans and students cheering for their fellow Golden Bears. [Photo by Annabelle Fong]"
+        },
+        "The game commenced with the ceremonial puck drop featuring the Mizuno family. Katz and Masako Mizuno have dedicated three years to the Cal Ice Hockey team, from cheering the team on in the stands at home and on the road to making all of our staff feel appreciated.",
+        "Their son, team captain Kodai Mizuno, was part of the starting line, which included other players like Ellis O'Dowd, Simon Mantoani, Anthony Sergeyev, Dominik Sedlak-Braude, and Aidan Comeau. They wasted no time establishing control of the game. Sophomore Dominik Sedlak-Braude fired the first goal of the game just 4:33 into the first period, assisted by his fellow teammate and forward Kodai Mizuno.",
+        "Reflecting on his goal that gave the team momentum in the first period, Sedlak-Braude credits the team’s preparation and the staff that helped bring the event together.",
+        "“It felt awesome. I think it reflects all the hard work our team has done. It felt really great to do that in front of all our fans. Big shout out to Michele for setting this all up and our coaching staff and interns,” he remarked.",
+        {
+          "image": "images/article16-1.webp",
+          "caption": "Alternate Captain Dominik Sedlak-Braude (#3) scoring the first goal of the night. [Photo by Annabelle Fong]"
+        },
+        "Anthony Sergeyev quickly added another point for Cal with an assist from Sedlak-Braude three minutes later. Later in the period, Roy Chebaclo fired the third goal of the night with the help of Mizuno and rookie forward Eddie Yu.",
+        "Going into the second period, the Bruins got increasingly more aggressive in an attempt to chip away at Cal’s three-goal lead. After several failed attempts, UCLA managed to eventually break through Cal’s defense with its first goal of the night at 9:47. The Golden Bears responded back by firing goals from players Goebel, Baker, and Chebaclo, extending Cal’s advantage to 8-1 by the end of the second period.",
+        "During the second intermission, spectators were greeted with the sight of the talented Cal Figure Skating team who delivered performances featuring songs like Never Enough, City of Stars, and more.",
+        "As the game progressed in the third period, the rivalry between UCLA and Cal grew more intense. Chebaclo scored his third goal of the night, completing an impressive hat trick.",
+        "When asked how it felt to score multiple goals with his family present at the game, Chebaclo shared “My family lives farther away and most of the season they watch the games on stream, so it was a great feeling to have them there and score a few in front of them.”",
+        {
+          "image": "images/article16-2.webp",
+          "caption": "Senior Roy Chebaclo (#25) & rookie Aidan Myers (#7) celebrating a goal. [Photo by Annabelle Fong]"
+        },
+        "Towards the last seven minutes of the game, an explosive confrontation broke out, involving multiple players from both teams and resulting in eight game misconducts.",
+        "“It kind of became a chippy game, so you know, they came out pretty physical. One of the guys kind of got in the scrum, so we all just responded as a line,” said Mizuno, reflecting on the physical nature of the fight. “If somebody’s getting punched up, you obviously got to step up.”",
+        "Players Fazio, Mizuno, Sergeyev, and Teruya were ejected from the game, but still faced victorious cheers of support from fans in the stands.",
+        "Despite the aggressive nature of the game, the scoreboard read 11-3 as the final buzzer sounded. The Cal Ice Hockey team had secured a decisive victory against UCLA in the Big Freeze. With eleven goals, a passionate home crowd, and a dominant win over UCLA, Cal Ice Hockey delivered a memorable night for UC Berkeley students, alumni, and hockey fans, showing the Bay Area they are a force to be reckoned with on the ice.",
+        "The Cal Ice Hockey team victoriously posing with their trophy after winning the Big Freeze tournament. [Photo by Yasmin Mohsen]"
+      ],
+      "author": "Kate Song ’30"
+    },
+    {
       "dateText": "5 November 2026",
       "title": "Cal Ice Hockey’s Rookie on the Rise: Meet Anthony Sergeyev",
       "titleClass": "articleTitle",

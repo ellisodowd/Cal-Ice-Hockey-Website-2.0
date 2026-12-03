@@ -685,6 +685,9 @@ table.stats.sortable th { padding: 0; }
   margin: 16px 0 22px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
 .artbylinewho { margin: 0; font-size: 13.5px; font-weight: 650; color: var(--muted); }
 .artp { font-size: 17px; line-height: 1.68; color: var(--ink); margin: 0 0 18px; }
+.artfig { margin: 6px 0 24px; }
+.artfig img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.artfig figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
 .artlabel { font-family: var(--disp); font-weight: 700; font-size: 12px; letter-spacing: 0.1em;
   text-transform: uppercase; color: var(--muted); margin: 0; }
 .artmore { display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit;
