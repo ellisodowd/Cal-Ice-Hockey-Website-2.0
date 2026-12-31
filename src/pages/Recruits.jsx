@@ -1,7 +1,7 @@
 import Header from '../components/Header.jsx'
 import Footer from '../components/Footer.jsx'
 
-const FORM_URL = 'https://forms.gle/nP5RbMVFuc2RLnWz9'
+const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSepUwLB8ogGzP2j9dZFTt6nsVXUsAYAsx47D1KmAR8O6INDWA/viewform?usp=header'
 
 // The reference site's own Recruits page pulls this copy from site.recruiting,
 // which is still unedited seed/placeholder text there. Rather than port that
